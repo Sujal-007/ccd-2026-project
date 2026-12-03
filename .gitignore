@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local uploads & logs
+/tmp/
+uploads/
+*.log
+
+# Secrets & Cloud credentials (NEVER commit!)
+*.pem
+*.key
+.env
+.aws/
+terraform.tfstate*
+.terraform/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
